@@ -8,6 +8,7 @@ type RuntimeContainer struct {
 	Name      string
 	Image     DockerImage
 	Env       map[string]string
+	Volumes   map[string]Volume
 }
 
 type Address struct {
@@ -21,6 +22,12 @@ type DockerImage struct {
 	Registry   string
 	Repository string
 	Tag        string
+}
+
+type Volume struct {
+	Path      string
+	HostPath  string
+	ReadWrite bool
 }
 ```
 
