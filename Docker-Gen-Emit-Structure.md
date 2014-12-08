@@ -54,6 +54,13 @@ For example, this is a JSON version of an emitted RuntimeContainer struct:
       "DOCKER_HOST":"unix:///var/run/docker.sock",
       "HOST_IP":"172.17.42.1"
    }
+   "Volumes":{
+      "/mnt":{
+         "Path":"/mnt",
+         "HostPath":"/Users/joebob/tmp",
+         "ReadWrite":true
+      }
+   }
 }
 ```
 
