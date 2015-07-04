@@ -1,6 +1,6 @@
 The emitted structure consists of the following Go structs:
 
-```
+```go
 type RuntimeContainer struct {
 	ID        string
 	Addresses []Address
@@ -33,7 +33,7 @@ type Volume struct {
 
 For example, this is a JSON version of an emitted RuntimeContainer struct:
 
-```
+```json
 {
    "ID":"71e9768075836eb38557adcfc71a207386a0c597dbeda240cf905df79b18cebf",
    "Addresses":[
@@ -53,7 +53,7 @@ For example, this is a JSON version of an emitted RuntimeContainer struct:
       "PATH":"/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
       "DOCKER_HOST":"unix:///var/run/docker.sock",
       "HOST_IP":"172.17.42.1"
-   }
+   },
    "Volumes":{
       "/mnt":{
          "Path":"/mnt",
